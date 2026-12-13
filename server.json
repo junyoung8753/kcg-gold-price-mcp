@@ -1,8 +1,9 @@
 {
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "kr.co.kcgold/kcg-gold-exchange",
   "title": "Korea Center Gold Exchange (KCG) Live Prices & Buyback Calculator",
-  "description": "Read-only live Korean gold and silver prices (24K/22K/18K/14K/10K), 19-item Jongno store lineup, SmartStore shipping offers, and multi-item buyback estimator from Korea Center Gold Exchange (kcgold.co.kr).",
-  "version": "0.2.195",
+  "description": "Live Korean gold/silver prices, 19-SKU store lineup, SmartStore quotes & buyback estimator (KCG).",
+  "version": "0.2.196",
   "websiteUrl": "https://kcgold.co.kr",
   "repository": {
     "url": "https://github.com/junyoung8753/kcg-gold-price-mcp",

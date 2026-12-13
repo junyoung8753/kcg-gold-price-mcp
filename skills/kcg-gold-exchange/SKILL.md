@@ -1,6 +1,6 @@
 ---
 name: kcg-gold-exchange
-description: Query live Korean gold/silver spot prices, 19-item Jongno bullion availability, online SmartStore offers, and non-destructive gold buyback estimates via Korea Center Gold Exchange (kcgold.co.kr) remote MCP and JSON API.
+description: "Live Korean gold/silver prices (금시세), Jongno bullion store & buyback estimator via kcgold.co.kr MCP/API."
 ---
 
 # KCG Gold Exchange Agent Skill (`kcgold.co.kr`)
